@@ -6,6 +6,7 @@ Author    : Ahmedur Rahman Shovon
 Created   : 06 July 2020
 Problem   : https://www.hackerrank.com/challenges/finding-the-percentage/problem
 '''
+import utils.session
 if __name__ == '__main__':
     n = int(input())
     student_marks = {}
